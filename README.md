@@ -40,16 +40,20 @@ The edge test cases also helped me find where the boundary of one grade category
 # Commit 3: Task 2 (sumEvenNumbers)
 
 ## Which tests in Task2Test were failing before your fix?
--
+-All three: testEmpty(), testOddNumbers(), and testSumEvenNumbers were failing before the fix.
 
 ## What was the issue in the code?
--
+-The issue was the method initialized the sum to 1 instead of 0. 
+The for loop used the incorrect comparison operator which caused it to try to access an index outside of the array,
+an ArrayIndexOutOfBoundsException
 
 ## What change did you make to fix it?
--
+-I changed the initial sum to 0. In the for loop, I changed the comparison operator from <= to <.
+This made sure the method would correctly process the loop condition and array elements without exceeding the boundary.
 
 ## How did the tests help guide your fix?
--
+-The tests helped me by informing me the method was trying to access invalid arrays.
+The empty array test showed the loop was trying to access an element even when there were none in the array.
 
 ---
 
