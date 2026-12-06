@@ -60,16 +60,20 @@ The empty array test showed the loop was trying to access an element even when t
 # Commit 4: Task 3 (sumRange)
 
 ## Which tests in Task3Test were failing before your fix?
--
+-Only one test failed: testSumRangeReverseOrder()
 
 ## What was the issue in the code?
--
+-The for loop only counted upward from the starting value to the ending value. 
+The loop didn't execute if the start value was greater than the end value.
 
 ## What change did you make to fix it?
--
+-I added an if-else statement. I checks whether the start value was greater or lesser compared to the end value.
+The method counts upward if the end value is greater and downward if the start value is greater.
 
 ## How did the tests help guide your fix?
--
+-The tests helped me by showing me the method should work in increments and decrements based on the start and end 
+values. The tests that already passed showed me what already worked, while the test that failed allowed me to see
+the issue and resolve it.
 
 ---
 
