@@ -1,36 +1,39 @@
 # Lab Reflection: Unit 8 Lab 1 - Git Version Control + Debugging (BuggyProgram)
 
 ## Student Name
-Enter your name here.
+Mylah Hale
 
 ## GitHub Repository URL
 Paste your GitHub repository URL here.
+https://github.com/m-a-hale/cmsc115-unit8lab1git
 
 ---
 
 # Commit 1: Initial Commit
 
 ## What did you include in this commit?
--
+-In this commit, I included the base files of the unit8_lab1 folder.
 
 ## What was the purpose of this commit?
--
+-The purpose of this commit was to represent the baseline version of my project.
 
 ---
 
 # Commit 2: Task 1 (getGrade)
 
 ## Which tests in Task1Test were failing before your fix?
--
+-Both testGrades() and testEdges() were failing before fixing the code.
 
 ## What was the issue in the code?
--
+-The issue with the code was that the grade categories were reversed, and > was used instead of >=.
 
 ## What change did you make to fix it?
--
+-I switched around "Exceeds" and "Meets" to correct the grade categories.
+I also changed the comparison operators from > to >=.
 
 ## How did the tests help guide your fix?
--
+-The tests helped guide my fix by showing me which scores were receiving the wrong results.
+The edge test cases also helped me find where the boundary of one grade category ended and another began.
 
 ---
 
