@@ -80,26 +80,35 @@ the issue and resolve it.
 # Overall Reflection
 
 ## Which task was the easiest to fix? Why?
--
+-The first task was easiest because I only had to switch around the categories and 
+correct a couple of comparison operators.
 
 ## Which task was the most difficult? Why?
--
+-The most difficult task was the final one, task 3. This was because I had to account for the ranges going in 
+different directions. The original loop only incremented upward, so more logic was needed for decrements while
+making sure I didn't mess up the other test cases that were already passing. 
 
 ## How did Git help you track your progress through the debugging process?
--
+-I was able to save and track my progress after each task. Separating the commits by task allowed me to keep each fix 
+organized while preserving a record of the changes made.
 
 ## Why is it important to make small, frequent commits when debugging code?
--
+-Small, frequent commits make it easier to see what has changed throughout the debugging process and why.
+They can also double as checkpoints that allow a programmer to return to an earlier version if something goes wrong.
 
 ## What did you learn about using JUnit tests to guide debugging?
--
+-I learned that the tests can help find problems in the code. I was able to see the expected results compared to the
+actual results. Edge cases and boundary checking were also helpful to make sure the code works in a bunch of different
+situations and circumstances.
 
 ---
 
 # Commit 5: Final Reflection
 
 ## What did you complete or update before making this final commit?
--
+-I completed all of the debugging tasks and completed the overall reflection.
 
 ## Why is it useful to document your work after completing a programming task?
--
+-Documenting my work helps me to catalog the problems I may encounter, the changes and edits I make, as well as what I 
+learned throughout the process. I also allows others to see and understand my code and reasoning behind any changes I 
+make.
